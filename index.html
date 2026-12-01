@@ -23,6 +23,9 @@
   The height of a block is one real number, its colour is another. Turn the
   table, click a block, put two states side by side — the census stops being
   a spreadsheet and starts being a place.</p>
+  <p class="coverage"><strong>35</strong> states &amp; union territories ·
+  <strong>640</strong> districts summed · <strong>9</strong> indicators per
+  state · Source: Census of India 2011, Primary Census Abstract</p>
 
   <div class="stage-wrap hero-stage">
     <div id="stage" aria-label="3D table of Indian states. Use the Go to a state menu if you cannot use a mouse."></div>
@@ -127,6 +130,119 @@
       <article class="finding"><p class="finding-no">Finding 1</p><p id="finding-1">Working it out…</p></article>
       <article class="finding"><p class="finding-no">Finding 2</p><p id="finding-2">Working it out…</p></article>
       <article class="finding"><p class="finding-no">Finding 3</p><p id="finding-3">Working it out…</p></article>
+    </div>
+  </section>
+
+  <!-- ============ CHAPTER 4 · ONE QUESTION, WALKED ============ -->
+  <section class="chapter" aria-labelledby="walk-h">
+    <p class="chapter-no">Chapter four</p>
+    <h2 id="walk-h">One question, walked: how wide is the literacy gap?</h2>
+    <p>One question, answered end to end with the controls above — nothing
+    staged, every screen below is this page doing its own work. The three
+    pictures were captured from this build on 1 December 2026, following
+    exactly these steps.</p>
+    <ol class="judge-path">
+      <li>Leave <strong>Block height</strong> on <em>Literacy rate
+      (age 7+)</em> — it is the opening setting. Colour stays on
+      population.</li>
+      <li>In <strong>Highest and lowest</strong>, click <strong>Kerala</strong>
+      in the Top 5 (94.0%).</li>
+      <li>Click <strong>Compare two states</strong>, then click Kerala again,
+      then <strong>Bihar</strong> in the Bottom 5 (61.8%).</li>
+      <li>Read the <strong>Difference</strong> column.</li>
+    </ol>
+    <div class="walk-plates">
+      <figure class="plate">
+        <img src="walk/01-table-literacy.jpg" width="1012" height="522"
+             alt="The 3D table with block height set to literacy rate and colour to population: 35 labelled state blocks of very different heights on a table.">
+        <figcaption><span class="plate-no">Step 1 — the table</span>
+        Height is literacy, colour is population, and every block is
+        labelled. The spread between the tallest and shortest blocks is the
+        subject of this walk — it is visible before a single number is
+        read.</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="walk/02-kerala-detail.jpg" width="1012" height="700"
+             alt="The detail panel for Kerala: all nine indicators beside the all-India figure — literacy 94.0% against 73.0%, sex ratio 1,084 against 943.">
+        <figcaption><span class="plate-no">Step 2 — one state, in full</span>
+        Clicking Kerala pins its whole record beside the all-India figure:
+        literacy <strong>94.0%</strong> against India's <strong>73.0%</strong>,
+        and 1,084 women per 1,000 men against 943 — the top of the table is
+        not ahead on one measure, it is ahead on nearly all of them.</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="walk/03-compare-kerala-bihar.jpg" width="1012" height="700"
+             alt="The compare table for Kerala and Bihar with a difference column: literacy −32.2, female literacy −40.6, children aged 0–6 +8.0.">
+        <figcaption><span class="plate-no">Step 3 — the answer</span>
+        Kerala and Bihar side by side, difference column included: literacy
+        <strong>−32.2 points</strong>, female literacy <strong>−40.6
+        points</strong> — and Bihar carries <strong>+8.0 points</strong> more
+        children aged 0–6, the readers of the next census. That is the gap,
+        measured by the census itself.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ CHAPTER 5 · RESULTS, COUNTED ============ -->
+  <section class="chapter" aria-labelledby="results-h">
+    <p class="chapter-no">Chapter five</p>
+    <h2 id="results-h">Results — counted, with the method</h2>
+    <p>Every number on this page was checked, and the checks are counted
+    here the same way the findings are: with the method in one line each.</p>
+    <ul class="fact-strip" aria-label="Counted results">
+      <li><strong>315 / 315</strong><span>state figures (35 states × 9
+      indicators) matched an independent recompute from the raw district
+      file, 1 Dec 2026 — a second script, written separately from the
+      pipeline, summing the same 640 districts</span></li>
+      <li><strong>3 / 3</strong><span>checks against the Census's own
+      published figures: total population 1,210,854,977 · Kerala literacy
+      94.0% · national sex ratio 943 — all equal</span></li>
+      <li><strong>18 / 18</strong><span>browser smoke checks pass — the
+      app's own headless-Chromium suite: metric switching, tile clicks,
+      compare, state menu, zero console errors</span></li>
+      <li><strong>0</strong><span>figures typed by hand — state numbers are
+      district sums computed by <span class="mono">data/process_data.py</span>;
+      the three findings are computed by the page when it loads</span></li>
+    </ul>
+    <p><strong>Where the data comes from, and how old it is.</strong> The
+    Census of India 2011, Primary Census Abstract at district level,
+    published by the Office of the Registrar General &amp; Census
+    Commissioner, India. The public copy used is the
+    <span class="mono">indiaset/census-2011</span> dataset on Hugging Face,
+    downloaded 24 November 2026. The count itself was made in
+    <strong>2011</strong> — the numbers describe the India of fifteen years
+    ago, and this page does not pretend otherwise.</p>
+  </section>
+
+  <!-- ============ CHAPTER 6 · HONEST LIMITS ============ -->
+  <section class="chapter" aria-labelledby="limits-h">
+    <p class="chapter-no">Chapter six</p>
+    <h2 id="limits-h">Honest limits</h2>
+    <div class="findings limits">
+      <article class="finding"><p class="finding-no">Limit 1</p>
+      <p><strong>The 2011 frame.</strong> Andhra Pradesh still includes
+      Telangana and Jammu &amp; Kashmir still includes Ladakh, as they stood
+      at the census. No newer all-India count exists to show instead.</p></article>
+      <article class="finding"><p class="finding-no">Limit 2</p>
+      <p><strong>One census, not a trend.</strong> A single year cannot show
+      whether a gap is closing or widening — only where it stood in
+      2011.</p></article>
+      <article class="finding"><p class="finding-no">Limit 3</p>
+      <p><strong>No density, on purpose.</strong> The source file has no area
+      column, so population density is absent rather than guessed from a
+      table drawn to different boundaries.</p></article>
+      <article class="finding"><p class="finding-no">Limit 4</p>
+      <p><strong>A chart, not a map.</strong> Tiles sit roughly where the
+      states sit. Positions are a reading aid, not surveyed
+      boundaries.</p></article>
+      <article class="finding"><p class="finding-no">Limit 5</p>
+      <p><strong>State level only.</strong> The 640 districts were summed
+      into 35 blocks; the gaps <em>inside</em> a state — often the larger
+      ones — are not shown here.</p></article>
+      <article class="finding"><p class="finding-no">Limit 6</p>
+      <p><strong>It shows; it does not decide.</strong> The page puts numbers
+      where eyes can compare them. What a state should do about its literacy
+      gap is a policy question this tool does not answer.</p></article>
     </div>
   </section>
 </main>

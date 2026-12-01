@@ -181,6 +181,34 @@ h2 { font-size: clamp(26px, 3.4vw, 34px); margin: 0 0 12px; }
 .finding p:last-child { margin: 0; font-size: 16.5px; }
 .finding b { font-variant-numeric: tabular-nums; }
 
+/* ---------- coverage line (masthead) ---------- */
+.coverage {
+  margin: 14px 0 0; font-size: 15px; color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.coverage strong { color: var(--ink); font-family: Georgia, serif; font-size: 17px; }
+
+/* ---------- the walk (chapter four) ---------- */
+.judge-path { margin: 10px 0 4px; padding-left: 22px; max-width: 46em; }
+.judge-path li { margin-bottom: 6px; }
+.walk-plates { display: grid; grid-template-columns: 1fr; gap: 28px; margin-top: 20px; }
+.plate { margin: 0; }
+.plate img {
+  width: 100%; height: auto; display: block;
+  border: 1px solid var(--hairline); border-radius: var(--radius);
+  background: var(--paper-deep);
+}
+.plate figcaption { font-size: 15.5px; margin-top: 9px; max-width: 46em; }
+.plate figcaption b, .plate figcaption strong { font-variant-numeric: tabular-nums; }
+.plate-no {
+  display: block; font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--terra); font-weight: 700; margin-bottom: 4px;
+}
+
+/* ---------- honest limits (chapter six) ---------- */
+.limits .finding { border-top-color: var(--teal); }
+.limits .finding-no { color: var(--teal); }
+
 /* ---------- footer ---------- */
 footer {
   max-width: 1060px; margin: 44px auto 0; padding: 22px 24px 46px;
